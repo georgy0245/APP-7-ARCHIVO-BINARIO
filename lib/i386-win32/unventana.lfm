@@ -1,0 +1,187 @@
+object Form1: TForm1
+  Left = 505
+  Height = 330
+  Top = 176
+  Width = 575
+  Caption = 'ARCHIVO CON TIPO'
+  ClientHeight = 330
+  ClientWidth = 575
+  OnCreate = FormCreate
+  LCLVersion = '3.8.0.0'
+  object babrir: TButton
+    Left = 14
+    Height = 25
+    Top = 14
+    Width = 75
+    Caption = 'ABRIR'
+    TabOrder = 0
+    OnClick = babrirClick
+  end
+  object bcerrar: TButton
+    Left = 14
+    Height = 25
+    Top = 44
+    Width = 75
+    Caption = 'CERRAR'
+    Enabled = False
+    TabOrder = 1
+    OnClick = bcerrarClick
+  end
+  object Panel1: TPanel
+    Left = 100
+    Height = 273
+    Top = 20
+    Width = 454
+    ClientHeight = 273
+    ClientWidth = 454
+    TabOrder = 2
+    object Label1: TLabel
+      Left = 146
+      Height = 22
+      Top = 18
+      Width = 106
+      Caption = 'PERSONAS'
+      Font.Height = -19
+      Font.Name = 'Sans'
+      Font.Style = [fsBold]
+      ParentFont = False
+    end
+    object Label2: TLabel
+      Left = 37
+      Height = 15
+      Top = 65
+      Width = 45
+      Caption = 'CARNET'
+    end
+    object Label3: TLabel
+      Left = 37
+      Height = 15
+      Top = 97
+      Width = 55
+      Caption = 'NOMBRES'
+    end
+    object Label4: TLabel
+      Left = 37
+      Height = 15
+      Top = 128
+      Width = 59
+      Caption = 'APELLIDOS'
+    end
+    object Label5: TLabel
+      Left = 37
+      Height = 15
+      Top = 159
+      Width = 28
+      Caption = 'SEXO'
+    end
+    object CI: TEdit
+      Left = 132
+      Height = 23
+      Top = 56
+      Width = 132
+      TabOrder = 0
+      TextHint = 'Carnet...'
+    end
+    object NOM: TEdit
+      Left = 132
+      Height = 23
+      Top = 88
+      Width = 188
+      TabOrder = 1
+      TextHint = 'Nombres...'
+    end
+    object APM: TEdit
+      Left = 132
+      Height = 23
+      Top = 120
+      Width = 276
+      TabOrder = 2
+      TextHint = 'Apellidos...'
+    end
+    object SEX: TEdit
+      Left = 132
+      Height = 23
+      Top = 152
+      Width = 80
+      TabOrder = 3
+      TextHint = 'Sexo...'
+    end
+    object bprimer: TButton
+      Left = 28
+      Height = 25
+      Top = 216
+      Width = 90
+      Caption = 'PRIMER'
+      Enabled = False
+      TabOrder = 4
+      OnClick = bprimerClick
+    end
+    object bsiguiente: TButton
+      Left = 132
+      Height = 25
+      Top = 216
+      Width = 90
+      Caption = 'SIGUIENTE'
+      Enabled = False
+      TabOrder = 5
+      OnClick = bsiguienteClick
+    end
+    object banterior: TButton
+      Left = 240
+      Height = 25
+      Top = 216
+      Width = 90
+      Caption = 'ANTERIOR'
+      Enabled = False
+      TabOrder = 6
+      OnClick = banteriorClick
+    end
+    object bultimo: TButton
+      Left = 344
+      Height = 25
+      Top = 216
+      Width = 90
+      Caption = 'ULTIMO'
+      Enabled = False
+      TabOrder = 7
+      OnClick = bultimoClick
+    end
+    object bactualizar: TButton
+      Left = 344
+      Height = 25
+      Top = 12
+      Width = 100
+      Caption = 'ACTUALIZAR'
+      Enabled = False
+      TabOrder = 8
+      OnClick = bactualizarClick
+    end
+  end
+  object badicionar: TButton
+    Left = 14
+    Height = 25
+    Top = 72
+    Width = 75
+    Caption = 'ADICONAR'
+    TabOrder = 3
+    OnClick = badicionarClick
+  end
+  object bbuscar: TButton
+    Left = 14
+    Height = 25
+    Top = 104
+    Width = 75
+    Caption = 'BUSCAR CI'
+    TabOrder = 4
+    OnClick = bbuscarClick
+  end
+  object bbusnombre: TButton
+    Left = 14
+    Height = 25
+    Top = 136
+    Width = 107
+    Caption = 'BUSCAR NOMBRE'
+    TabOrder = 5
+    OnClick = bbusnombreClick
+  end
+end
